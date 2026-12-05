@@ -1,0 +1,115 @@
+{
+  "product": "BWM",
+  "name": "Buy With Me",
+  "doNotScrape": true,
+  "doNotLogin": true,
+  "localStorageKey": "bwm.sourceMemory",
+  "preference": "Query priority sources first, in the listed order, then discovered, then any userAdded entries merged from localStorage key bwm.sourceMemory. Do not scrape pages and do not log in.",
+  "queries": ["Ryzen 9950", "RTX 5080", "RTX 5090", "RTX 4090"],
+  "note": "Режим «Купить» или «Продать» в центре сцены. Запросы этого режима слева, объявления справа. Снимок страниц, не живой сбор и не вход в аккаунты.",
+  "search": {
+    "buy": [
+      { "id": "9950", "text": "Ryzen 9950" },
+      { "id": "5080", "text": "RTX 5080" },
+      { "id": "5090", "text": "RTX 5090" },
+      { "id": "4090", "text": "RTX 4090" }
+    ],
+    "sell": []
+  },
+  "searchOrder": [
+    "olx",
+    "rozetka",
+    "kleinanzeigen",
+    "amazon-de",
+    "ebay",
+    "allegro",
+    "back-market",
+    "idealo",
+    "alternate",
+    "coolblue"
+  ],
+  "priority": [
+    {
+      "id": "olx",
+      "name": "OLX",
+      "sub": "",
+      "region": "Польша и Украина",
+      "url": "https://www.olx.pl",
+      "color": "#2EE6C7"
+    },
+    {
+      "id": "rozetka",
+      "name": "Rozetka",
+      "sub": "Розетка",
+      "region": "Украина",
+      "url": "https://rozetka.com.ua",
+      "color": "#7DFF6A"
+    },
+    {
+      "id": "kleinanzeigen",
+      "name": "Kleinanzeigen",
+      "sub": "клайненцайген",
+      "region": "Германия",
+      "url": "https://www.kleinanzeigen.de",
+      "color": "#FFC14D"
+    }
+  ],
+  "discovered": [
+    {
+      "id": "amazon-de",
+      "name": "Amazon.de",
+      "sub": "",
+      "region": "Германия, доставка по ЕС",
+      "url": "https://www.amazon.de",
+      "color": "#FF9F1C"
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "sub": "",
+      "region": "Европа",
+      "url": "https://www.ebay.de",
+      "color": "#FF5A7A"
+    },
+    {
+      "id": "allegro",
+      "name": "Allegro",
+      "sub": "",
+      "region": "Польша, доставка по ЕС",
+      "url": "https://allegro.pl",
+      "color": "#FF6A3D"
+    },
+    {
+      "id": "back-market",
+      "name": "Back Market",
+      "sub": "",
+      "region": "Восстановленная техника, ЕС",
+      "url": "https://www.backmarket.de",
+      "color": "#D6FF4A"
+    },
+    {
+      "id": "idealo",
+      "name": "Idealo",
+      "sub": "",
+      "region": "Сравнение цен, Германия и ЕС",
+      "url": "https://www.idealo.de",
+      "color": "#7EB6FF"
+    },
+    {
+      "id": "alternate",
+      "name": "Alternate",
+      "sub": "",
+      "region": "Комплектующие, доставка по ЕС",
+      "url": "https://www.alternate.de",
+      "color": "#C084FC"
+    },
+    {
+      "id": "coolblue",
+      "name": "Coolblue",
+      "sub": "",
+      "region": "Нидерланды, Бельгия, Германия",
+      "url": "https://www.coolblue.nl",
+      "color": "#3EC6FF"
+    }
+  ]
+}
